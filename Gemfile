@@ -12,8 +12,8 @@ source "https://rubygems.org"
 
 # gem "github-pages", group: :jekyll_plugins
 gem "jekyll", "~> 4.4.1"
-gem "jekyll-remote-theme"
-gem 'jekyll-include-cache'
+gem "jekyll-remote-theme", "~> 0.6"
+gem "jekyll-include-cache", "~> 0.3"
 
 # If you want to use GitHub Pages, remove the "gem "jekyll"" above and
 # uncomment the line below. To upgrade, run `bundle update github-pages`.
@@ -21,7 +21,7 @@ gem 'jekyll-include-cache'
 
 # If you have any plugins, put them here!
 group :jekyll_plugins do
-  gem "jekyll-feed", "~> 0.15"
+  gem "jekyll-feed", "~> 0.18"
   gem "jekyll-paginate"
   gem "jekyll-sitemap"
   gem "jekyll-gist"
